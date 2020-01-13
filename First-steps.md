@@ -1,0 +1,2 @@
+- Primeiro foi feita a configuração do kubectl para apontar para o cluster criado no Google Cloud
+- 
